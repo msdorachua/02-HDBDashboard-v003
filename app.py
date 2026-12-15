@@ -13,7 +13,7 @@ st.set_page_config(page_title="HDB Resale Price Dashboard", layout="wide")
 
 
 # Add a title and a short introduction at the top of the page.
-st.title("HDB Resale Price Dashboard")
+st.title("HDB Resale Price Dashboard by Dora")
 st.write("Explore HDB resale prices using the filters and charts below.")
 
 
