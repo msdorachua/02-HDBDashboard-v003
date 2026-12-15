@@ -140,7 +140,7 @@ with first_chart_row[1]:
         median_price_by_month,
         x="month",
         y="resale_price",
-        color="#B49AE8",
+        color="#E196ED",
         width="stretch"
     )
 
