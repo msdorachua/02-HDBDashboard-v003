@@ -127,7 +127,7 @@ with first_chart_row[0]:
         median_price_by_town,
         x="town",
         y="resale_price",
-        color="#E196ED",
+        color="#66D1BD",
         sort=False,
         width="stretch"
     )
@@ -140,7 +140,7 @@ with first_chart_row[1]:
         median_price_by_month,
         x="month",
         y="resale_price",
-        color="#E196ED",
+        color="#66D1BD",
         width="stretch"
     )
 
@@ -156,7 +156,7 @@ with second_chart_row[0]:
         scatter_data,
         x="floor_area_sqm",
         y="resale_price",
-        color="#E196ED",
+        color="#66D1BD",
         width="stretch"
     )
 
@@ -168,7 +168,7 @@ with second_chart_row[1]:
         flats_sold_by_month,
         x="month",
         y="number_of_flats",
-        color="#E196ED",
+        color="#66D1BD",
         width="stretch"
     )
 
